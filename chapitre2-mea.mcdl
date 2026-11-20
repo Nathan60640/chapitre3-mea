@@ -1,0 +1,71 @@
+{
+  "Nom": "chapitre2-mea",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "acd1ef2f-0032-43a8-9448-ee88994c11e2",
+      "Nom": "CLIENT",
+      "X": 220,
+      "Y": 190,
+      "Attributs": [
+        {
+          "Nom": "Num\u00E9ro",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "Nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "Pr\u00E9nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "0cba5de1-4482-42e1-ac60-dc1f9d5a78aa",
+      "Nom": "EMPLOYE",
+      "X": 220,
+      "Y": 360,
+      "Attributs": [
+        {
+          "Nom": "N\u00B0insee",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "Nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "Pr\u00E9nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "2d9383c9-d1ec-4716-80a6-f839f45826e6",
+      "Nom": "SERVICE",
+      "X": 410,
+      "Y": 350,
+      "Attributs": [
+        {
+          "Nom": "Code",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "D\u00E9signation",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": []
+}
